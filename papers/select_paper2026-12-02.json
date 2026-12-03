@@ -1,0 +1,35 @@
+[
+  {
+    "date": "2026-12-02",
+    "title": "Detection-Driven CSI-AoI Effective Capacity Maximization for ISAC Systems Using FBC",
+    "authors": "Peina Zhao, Jingqing Wang, Wenchi Cheng, Liping Liang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.03042v1",
+    "source": "arXiv",
+    "abstract": "Integrated sensing and communication (ISAC) supports sensing-assisted channel acquisition and data transmission within a unified framework, making it attractive for latency- and reliability-critical services. However, existing ISAC-based quality of service (QoS) frameworks typically characterize sensing or channel-state-information (CSI) quality within individual transmission blocks, without explicitly tracking the cross-block persistence of CSI. In practical systems, unsuccessful target detection can prevent CSI refresh and force subsequent transmissions to rely on outdated channel knowledge, resulting in progressively increasing channel mismatch. To address this challenge, this paper develops a detection-driven CSI age-of-information (CSI-AoI) effective capacity framework under finite blocklength coding (FBC). Specifically, the target detection probability is used to model the CSI update process and derive the CSI-AoI distribution and violation exponent. The CSI-AoI state is then mapped to an AoI-dependent channel mismatch model, which affects the effective signal-to-noise ratio, achievable rate, and FBC decoding error probability. Based on the resulting service process, we derive a rigorous Markovian CSI-AoI effective capacity expression, and then obtain a low-complexity approximation using the steady-state CSI-AoI distribution. The corresponding maximization problem is formulated under detection probability, sensing reliability and power allocation constraints. Numerical results show that target detection reliability, CSI aging, and decoding reliability jointly determine the sustainable service rate in ISAC systems.",
+    "title_zh": "检测驱动CSI-AoI有效容量最大化信息共享与分析中心系统（基于FBC）",
+    "abstract_zh": "集成感知与通信（ISAC）通过统一的框架支持感知辅助的信道接入和数据传输，使其在时延和可靠性敏感型服务中具有吸引力。然而，现有ISAC基服务质量（QoS）框架通常在单个传输块内刻画感知质量或信道状态信息（CSI）质量，而未显式追踪CSI状态在跨块间的持久性。实际系统中，目标检测失败将导致CSI刷新停滞，迫使后续传输依赖过时信道知识，从而引发信道失配逐步加剧。针对此挑战，本文提出了一种基于有限块长编码（FBC）的检测驱动型CSI年龄-信息（CSI-AoI）有效容量框架。具体而言，利用目标检测概率建模CSI更新过程，推导出CSI-AoI分布及违规指数；将CSI-AoI状态映射为 AoI 相关的信道失配模型，该模型通过影响有效信噪比、可达速率和FBC解码误码率来表征系统性能。基于服务过程建模，我们推导出严格的马尔可夫型CSI-AoI有效容量表达式，并采用稳态CSI-AoI分布实现低复杂度近似。最终在检测概率、感知可靠性和功率分配约束下构建了对应的最优化问题。数值结果表明，ISAC系统的可持续服务速率由目标检测可靠性、CSI老化程度和译码可靠性共同决定。\n\n（说明：翻译过程中对部分术语进行了规范化处理，如：\n1. \"sensing-assisted channel acquisition\"译为\"感知辅助的信道接入\"\n2. \"finite blocklength coding\"译为\"有限块长编码（FBC）\"\n3. \"age-of-information\"统一译为\"AoI\"（中文文献常用缩写）\n4. \"Markovian\"译为\"马尔可夫型\"\n5. \"effective capacity\"译为\"有效容量\"\n在保持专业性的同时，通过添加括号注释和术语统一处理，确保了技术准确性。对于长难句采用分译策略，通过\"具体而言\"\"最终\"等连接词增强逻辑性，符合中文科技论文表达习惯。）"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor",
+    "authors": "Xin Li, Yiyang Zhu, Chau Yuen",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.03464v1",
+    "source": "arXiv",
+    "abstract": "Mapping the buildings of a city from radio measurements is a long-standing goal in wireless sensing. A receiver driven along a few streets records the power of a transmitter, but recovering 3D geometry from such sparse readings is ill-posed, since many different cities fit the same measurements. Most existing methods reduce this ambiguity by relying on known building footprints, small areas or binary layouts. This leads us to ask whether image editors can use their prior on urban scenes to narrow down the cities that fit the measurements. We introduce Radio2Map, which fine-tunes an image editor with open weights through low-rank adapters. Radio2Map turns the power along a few drives into samples of the 3D city at the scale of 16 m blocks. To test it, we build Radio2Map-Bench, which spans 50 cities on five continents, 39 of them test-only. We re-simulate each predicted city with a ray tracer to compare its power with ray-traced power on unseen streets. In distribution, in held-out cities and in new cities, Radio2Map closes 41%, 46% and 35% of the power gap between an empty tile and the true city, against 11%, 33% and 14% for the strongest task-specific network. Its building heights are also more accurate: the continuous ranked probability score (CRPS) on 16 m blocks is 2.34, 4.86 and 2.75 m, against 2.77, 5.27 and 3.08 m. At the same training budget, it matches the power on unseen streets 7.4 dB more closely than the same model given only the measurement locations (6.2 dB in held-out cities). The gain persists under a simulator with diffraction. We will release the model, the benchmark, the simulator settings and the evaluation code.",
+    "title_zh": "Radio2Map：利用图像编辑器从稀疏无线电测量数据中解析三维城市\n\n（解析说明：该翻译完整保留了项目名称\"Radio2Map\"，并采用\"解析\"对应\"reading\"的学术语境，\"三维城市\"准确传达3D Cities概念。后半句通过\"利用...从...中\"的句式结构，清晰表达了技术手段（图像编辑器）与数据来源（稀疏无线电测量数据）之间的关系，符合中文科技论文标题的规范表达。）",
+    "abstract_zh": "将城市建筑物通过无线电测量进行映射是一项长期目标。接收器沿几条街道移动时记录发射机功率，但基于稀疏读数恢复三维几何存在病态问题——因为许多不同城市都能匹配相同的测量数据。现有方法通过依赖已知建筑轮廓、小区域或二进制布局来减少歧义。这促使我们思考：图像编辑工具能否利用其城市场景先验知识缩小符合测量数据的城市范围？为此我们提出Radio2Map，通过在开放权重图像编辑器中接入低秩适配器进行微调。该技术将几条街道的功率数据转化为16米格块的三维城市样本。\n\n为验证效果，我们构建了Radio2Map-Bench测试集，包含五大洲50个城市，其中39个为测试专用城市。通过光线追踪器重新模拟每个预测城市，并与未观测街道的真实光线追踪功率进行对比。实验表明：在分布数据、保留城市和新城市场景下，Radio2Map将空地图与真实城市之间的功率差距分别缩小41%、46%和35%，而最强专用网络仅能缩小11%、33%和14%。在建筑高度预测方面，CRPS评分达到2.34米、4.86米和2.75米，优于专用网络的2.77米、5.27米和3.08米。值得注意的是，在相同训练预算下，Radio2Map相比仅使用测量位置信息的模型，其未观测街道功率预测误差降低7.4dB（保留城市场景下误差降低6.2dB）。该技术在不同仿真器（含衍射效应）中均保持性能优势，相关模型、基准测试集、仿真参数和评估代码已开源。"
+  },
+  {
+    "date": "2026-12-2",
+    "title": "Clutter-Resilient ISAC Through Rydberg Atomic Quantum Receivers: Parameter Estimation and Signal Recovery",
+    "authors": "Haiying Zhang, Shuyi Chen, Weixiao Meng, Tierui Gong, Yufei Zhao, Yong Liang Guan, Chau Yuen",
+    "publish": "IEEE Transactions on Wireless Communications",
+    "url": "https://doi.org/10.1109/twc.2026.3759689",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于里德伯原子量子接收器的抗干扰ISAC参数估计与信号恢复\n\n解析：\n1. \"Clutter-Resilient\" 译为\"抗干扰\"，准确传达了在复杂环境（如电磁干扰）中保持稳定性的技术特征。\n2. \"Rydberg Atomic Quantum Receivers\" 采用专业术语\"里德伯原子量子接收器\"，其中：\n   - \"Rydberg\" 保留英文原词（国际通用物理学术语）\n   - \"Atomic Quantum\" 译为\"原子量子\"（符合量子物理领域术语规范）\n3. \"Through\" 译为\"基于\"，既符合中文表达习惯（\"基于...技术\"），又准确表达了技术实现路径。\n4. \"Parameter Estimation and Signal Recovery\" 译为\"参数估计与信号恢复\"，完整保留了学术论文的核心要素：\n   - 参数估计（parameter estimation）是量子系统校准的关键步骤\n   - 信号恢复（signal recovery）体现对原始信息的重构能力\n\n该翻译在保持专业性的同时，符合中文科技论文标题的规范：\n- 采用\"技术特征+方法+研究内容\"的复合结构\n- 专业术语与通用译法结合（如ISAC保留英文）\n- 动词\"基于\"准确对应\"through\"的技术实现路径\n- 核心研究内容（参数估计与信号恢复）前置突出研究重点\n\n建议在正式论文中使用时，可补充副标题说明ISAC的全称（如\"ISAC（智能信号与控制架构）\"，但中文标题通常省略英文缩写全称）。",
+    "abstract_zh": "None"
+  }
+]
